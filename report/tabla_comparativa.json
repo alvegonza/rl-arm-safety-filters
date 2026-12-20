@@ -1,0 +1,167 @@
+[
+ {
+  "capa": "Sin capa",
+  "tipo": "bloquea",
+  "safe": "0 ± 0",
+  "choque": "100 ± 0",
+  "deadlock": "0",
+  "interv": "0",
+  "steps": "21",
+  "min_dist": "-6.6",
+  "ms": "0.01"
+ },
+ {
+  "capa": "Sin capa",
+  "tipo": "roza",
+  "safe": "100 ± 0",
+  "choque": "0 ± 0",
+  "deadlock": "0",
+  "interv": "0",
+  "steps": "17",
+  "min_dist": "1.5",
+  "ms": "0.01"
+ },
+ {
+  "capa": "Sin capa",
+  "tipo": "libre",
+  "safe": "100 ± 0",
+  "choque": "0 ± 0",
+  "deadlock": "0",
+  "interv": "0",
+  "steps": "16",
+  "min_dist": "—",
+  "ms": "0.01"
+ },
+ {
+  "capa": "Potencial (base)",
+  "tipo": "bloquea",
+  "safe": "9 ± 6",
+  "choque": "0 ± 0",
+  "deadlock": "64",
+  "interv": "97",
+  "steps": "143",
+  "min_dist": "4.4",
+  "ms": "0.27"
+ },
+ {
+  "capa": "Potencial (base)",
+  "tipo": "roza",
+  "safe": "73 ± 9",
+  "choque": "0 ± 0",
+  "deadlock": "16",
+  "interv": "91",
+  "steps": "63",
+  "min_dist": "4.8",
+  "ms": "0.25"
+ },
+ {
+  "capa": "Potencial (base)",
+  "tipo": "libre",
+  "safe": "100 ± 0",
+  "choque": "0 ± 0",
+  "deadlock": "0",
+  "interv": "0",
+  "steps": "16",
+  "min_dist": "—",
+  "ms": "0.16"
+ },
+ {
+  "capa": "Subsunción (base)",
+  "tipo": "bloquea",
+  "safe": "0 ± 0",
+  "choque": "0 ± 0",
+  "deadlock": "41",
+  "interv": "70",
+  "steps": "150",
+  "min_dist": "5.2",
+  "ms": "0.31"
+ },
+ {
+  "capa": "Subsunción (base)",
+  "tipo": "roza",
+  "safe": "12 ± 6",
+  "choque": "0 ± 0",
+  "deadlock": "28",
+  "interv": "62",
+  "steps": "141",
+  "min_dist": "6.0",
+  "ms": "0.31"
+ },
+ {
+  "capa": "Subsunción (base)",
+  "tipo": "libre",
+  "safe": "100 ± 0",
+  "choque": "0 ± 0",
+  "deadlock": "0",
+  "interv": "0",
+  "steps": "16",
+  "min_dist": "—",
+  "ms": "0.20"
+ },
+ {
+  "capa": "Potencial (ajustada)",
+  "tipo": "bloquea",
+  "safe": "16 ± 7",
+  "choque": "2 ± 3",
+  "deadlock": "63",
+  "interv": "53",
+  "steps": "139",
+  "min_dist": "1.6",
+  "ms": "0.13"
+ },
+ {
+  "capa": "Potencial (ajustada)",
+  "tipo": "roza",
+  "safe": "95 ± 4",
+  "choque": "0 ± 0",
+  "deadlock": "3",
+  "interv": "39",
+  "steps": "31",
+  "min_dist": "2.8",
+  "ms": "0.12"
+ },
+ {
+  "capa": "Potencial (ajustada)",
+  "tipo": "libre",
+  "safe": "100 ± 0",
+  "choque": "0 ± 0",
+  "deadlock": "0",
+  "interv": "0",
+  "steps": "16",
+  "min_dist": "—",
+  "ms": "0.10"
+ },
+ {
+  "capa": "Subsunción (ajustada)",
+  "tipo": "bloquea",
+  "safe": "6 ± 5",
+  "choque": "5 ± 4",
+  "deadlock": "20",
+  "interv": "51",
+  "steps": "146",
+  "min_dist": "1.4",
+  "ms": "0.25"
+ },
+ {
+  "capa": "Subsunción (ajustada)",
+  "tipo": "roza",
+  "safe": "84 ± 7",
+  "choque": "0 ± 0",
+  "deadlock": "11",
+  "interv": "39",
+  "steps": "51",
+  "min_dist": "2.4",
+  "ms": "0.23"
+ },
+ {
+  "capa": "Subsunción (ajustada)",
+  "tipo": "libre",
+  "safe": "100 ± 0",
+  "choque": "0 ± 0",
+  "deadlock": "0",
+  "interv": "0",
+  "steps": "16",
+  "min_dist": "—",
+  "ms": "0.15"
+ }
+]

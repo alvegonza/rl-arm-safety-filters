@@ -1,0 +1,12 @@
+# Instala PyTorch aparte y ANTES, en su versión CPU:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+mujoco
+gymnasium
+stable-baselines3
+opencv-python
+numpy
+matplotlib
+imageio
+tensorboard
+tqdm
+rich

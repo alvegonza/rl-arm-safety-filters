@@ -1,0 +1,32 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Salidas de entrenamiento (pesan mucho y se regeneran)
+runs/
+checkpoints/
+*.zip
+*.pkl
+# el modelo final sí se sube, para poder evaluar sin entrenar
+!models/ppo_reach_s0.zip
+!models/vecnormalize_reach_s0.pkl
+
+# Media: solo los GIFs del README
+media/*
+!media/header.gif
+!media/no_layer_crash.gif
+!media/potential_safe.gif
+!media/subsumption_safe.gif
+!media/potential_deadlock.gif
+
+# Documentos
+*.docx
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
