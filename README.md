@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="media/header.gif" alt="Pixel-art arm: it hits the obstacle with no safety layer, then goes around it with the potential field layer" width="640">
+<img src="media/header.gif" alt="The arm hits the obstacle with no safety layer, then goes under it with the potential field layer" width="640">
 
 # rl-arm-safety-filters — Reactive safety layers for an RL-trained arm
 
